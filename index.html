@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="login-card" aria-labelledby="login-title">
+      <h1 id="login-title">Login</h1>
+
+      <form class="login-form">
+        <label class="input-group" for="username">
+          <input id="username" name="username" type="text" placeholder="Username" autocomplete="username">
+          <span class="icon" aria-hidden="true">👤</span>
+        </label>
+
+        <label class="input-group" for="password">
+          <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password">
+          <span class="icon" aria-hidden="true">🔒</span>
+        </label>
+
+        <div class="form-row">
+          <label class="checkbox-group" for="remember">
+            <input id="remember" name="remember" type="checkbox">
+            <span>Remember me</span>
+          </label>
+
+          <a href="/" class="text-link">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="login-button">Login</button>
+      </form>
+
+      <p class="register-text">
+        Don't have an account?
+        <a href="/" class="text-link">Register</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
